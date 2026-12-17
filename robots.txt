@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://meshal1984x.github.io/prayer-app-site/sitemap.xml
